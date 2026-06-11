@@ -1,0 +1,6 @@
+----- Portfolio Summary -----
+AAPL - Quantity: 50, Price: $180, Total: $9000
+TSLA - Quantity: 40, Price: $250, Total: $10000
+AMZN - Quantity: 20, Price: $150, Total: $3000
+
+Total Investment Value: $22000
